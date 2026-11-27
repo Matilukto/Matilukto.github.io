@@ -508,3 +508,47 @@ textarea.in { min-height: 140px; resize: vertical; }
   .leo-row { width: auto; max-width: 100%; gap: 12px; }
   .bubble { min-width: 0; flex: 1 1 auto; padding: 14px 16px; }
 }
+
+/* ================= round 2 ================= */
+
+/* stack: testing skills under the tools */
+.s-label { font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.testline { border-top: 1px solid var(--hair); padding-top: 22px; display: flex; flex-direction: column; gap: 14px; }
+.tl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; }
+.tl-row .s-label { flex: 0 0 120px; }
+.chips-plain { margin: 0; padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips-plain li { font-size: 13px; padding: 5px 12px; border-radius: 999px; background: var(--soft); color: var(--text); }
+@media (max-width: 480px) { .tl-row .s-label { flex-basis: 100%; } }
+
+/* access card: back face is the same size as the front; keep its content inside */
+.face.back .field .v { font-size: 14px; line-height: 1.4; }
+.face.back { gap: 8px; overflow: hidden; width: auto; } /* width:auto beats the project-page .back{width:fit-content}, which shrank the back face */
+
+/* services: four cards, laid out evenly */
+.services { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 480px) { .services { grid-template-columns: minmax(0, 1fr); } }
+
+/* footer connect = icon row */
+.f-icons { display: flex; flex-wrap: wrap; gap: 8px; }
+.f-social .f-icons a { width: 40px; height: 40px; justify-content: center; gap: 0; border: 1px solid var(--sep); border-radius: 50%; color: var(--text); transition: background .15s; }
+.f-social .f-icons a:hover { background: rgba(127, 127, 127, .15); color: var(--text); }
+
+/* hero fills the first screen on larger viewports */
+@media (min-width: 900px) {
+  .hero { min-height: calc(100vh - 180px); min-height: calc(100svh - 180px); display: flex; flex-direction: column; justify-content: center; }
+}
+
+/* very narrow phones: keep the front of the access card inside its box */
+@media (max-width: 340px) {
+  .face { padding: 16px 16px; gap: 10px; }
+  .face-head { font-size: 10px; letter-spacing: .08em; padding-bottom: 8px; }
+  .photo img { width: 72px; height: 88px; }
+  .face-body { gap: 12px; }
+  .field .v.big { font-size: 15px; }
+  .field .v { font-size: 14px; }
+}
+
+/* flip reliability: only the visible face takes clicks, faces separated in 3D */
+.face.front { transform: translateZ(1px); }
+.face.back { transform: rotateY(180deg) translateZ(1px); }
+.flipper:not(.is-flipped) .face.back, .flipper.is-flipped .face.front { pointer-events: none; }

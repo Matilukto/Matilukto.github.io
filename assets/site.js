@@ -173,7 +173,7 @@
     flipper.style.transform = 'rotateX(' + tiltX.toFixed(2) + 'deg) rotateY(' + ((flipped ? 180 : 0) + tiltY).toFixed(2) + 'deg)';
   }
   document.querySelectorAll('[data-flip]').forEach(function (b) {
-    b.addEventListener('click', function () { flipped = !flipped; applyCard(); });
+    b.addEventListener('click', function (e) { e.stopPropagation(); flipped = !flipped; flipper.classList.toggle('is-flipped', flipped); applyCard(); });
   });
 
   function onMove(x, y) {
