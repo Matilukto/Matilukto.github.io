@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DTasks · Matt Tyrone De Leon</title>
+<meta name="description" content="DTasks: an offline daily checklist for iPhone that remembers your routine. Built solo by Matt Tyrone De Leon with plain HTML, CSS, JavaScript and IndexedDB.">
+<meta name="theme-color" content="#14161A">
+<link rel="canonical" href="https://matilukto.github.io/projects/dtasks">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Matt Tyrone De Leon">
+<meta property="og:title" content="DTasks · Matt Tyrone De Leon">
+<meta property="og:description" content="DTasks: an offline daily checklist for iPhone that remembers your routine. Built solo by Matt Tyrone De Leon with plain HTML, CSS, JavaScript and IndexedDB.">
+<meta property="og:url" content="https://matilukto.github.io/projects/dtasks">
+<meta property="og:image" content="https://matilukto.github.io/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{var t=localStorage.getItem('md-theme');if(t)document.documentElement.setAttribute('data-theme',t);if(sessionStorage.getItem('md-intro'))document.documentElement.classList.add('intro-seen')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="topnav">
+  <nav aria-label="Main">
+    <a class="brand" href="../">Matt Tyrone De Leon<span>.</span></a>
+    <div class="tabs" id="tabs">
+      <a href="../#about">About</a>
+      <a href="../#experience">Experience</a>
+      <a href="../#services">Services</a>
+      <a href="../#work" class="active">Projects <small>5</small></a>
+      <a href="../#stack">Stack <small>15</small></a>
+      <a href="../#certs">Certs <small>5</small></a>
+    </div>
+    <div class="nav-right">
+      <a class="iconbtn" href="../assets/Matt-De-Leon-Resume.pdf" target="_blank" rel="noopener" aria-label="View my resume (PDF)" title="Resume (PDF)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></a>
+      <button class="iconbtn" type="button" data-theme-toggle aria-label="Switch between dark and light mode"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+      <button class="iconbtn menu-btn" type="button" aria-label="Open menu" aria-controls="tabs" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+      <a class="nav-contact" href="../#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap p-wrap" id="top">
+
+  <section class="section" style="display:flex;flex-direction:column;gap:28px">
+    <a class="back" href="../#work">← All projects</a>
+    <div style="display:flex;flex-direction:column;gap:14px">
+      <div class="eyebrow">Offline daily checklist · iPhone web app</div>
+      <div class="p-title"><h1 data-jump>DTasks</h1><span class="pill">Personal project</span></div>
+      <p class="tagline">An offline daily checklist that remembers your routine so you don't have to retype it.</p>
+    </div>
+    <div class="meta">
+      <div><b>MY ROLE</b><span>Solo: product design, development, testing</span></div>
+      <div><b>PLATFORM</b><span>iPhone Home Screen web app (PWA), also desktop browsers</span></div>
+      <div><b>STACK</b><span>HTML · CSS · JavaScript · IndexedDB · Service worker</span></div>
+      <div><b>STATUS</b><span>Live, used on my own iPhone</span></div>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap">
+      <a class="btn btn-accent" href="https://matilukto.github.io/DTasks/" target="_blank" rel="noopener">Open the app</a>
+      <a class="btn" href="https://github.com/Matilukto/DTasks" target="_blank" rel="noopener">View the code on GitHub</a>
+    </div>
+    <figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+      <img class="shot" src="../assets/dtasks/showcase.webp" alt="Four DTasks screens: Today, a custom day, History and Today in light mode" width="1600" height="1000" style="width:100%;height:auto;border-radius:14px;box-shadow:var(--shadow)">
+      <figcaption class="kicker">Screens show a sample routine and made-up history</figcaption>
+    </figure>
+  </section>
+
+  <section class="section split">
+    <div class="side"><span class="kicker">The project</span><h2 class="h2p">Set the routine once.</h2></div>
+    <div class="main">
+      <div class="prose">
+        <p>Most to-do apps treat every day as a blank page. For a routine like school, workouts and chores, that means retyping the same list or scrolling past tasks that don't apply today.</p>
+        <p class="muted">DTasks starts from the opposite idea: set a weekly list once, let each task repeat on the weekdays you choose, and change only the days that differ. The next day goes back to the original list by itself. It works offline, keeps every task on the phone, and needs no account.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section split">
+    <div class="side"><span class="kicker">My part</span><h2 class="h2p">What I did</h2></div>
+    <div class="main">
+      <div class="did">
+        <div><b>SOLO BUILD</b><span>Designed, built, tested and deployed the whole app on GitHub Pages, and installed it on my own iPhone.</span></div>
+        <div><b>NO DEPENDENCIES</b><span>Plain HTML, CSS and ES modules with no build step and no third-party code. IndexedDB for storage, a service worker for offline.</span></div>
+        <div><b>PRIVATE BY DESIGN</b><span>No accounts, server or sync. Since nothing is in the cloud, backup to a JSON file is a first-class feature with a weekly reminder.</span></div>
+        <div><b>TESTING</b><span>61 unit tests with Node's built-in test runner, plus a browser end-to-end suite: 10 user flows and layout checks at 9 screen sizes.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="display:flex;flex-direction:column;gap:48px">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span class="kicker">01 · How it works</span>
+      <h2 class="h2p">Four screens, one routine.</h2>
+    </div>
+    <div class="feature-list">
+        <div class="feature">
+          <div class="media"><img class="shot tall" src="../assets/dtasks/plan.webp" alt="Plan screen with the original daily list" loading="lazy" width="585" height="1266"></div>
+          <div class="copy"><span class="kicker">Plan</span><h3>The original weekly list</h3><p>Set tasks once and reorder them with up and down buttons. Each task repeats on the weekdays chosen for it, every day by default, and can carry one tag such as School, Workout or Wash.</p></div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot tall" src="../assets/dtasks/custom-day.webp" alt="A future day with one task skipped and two added" loading="lazy" width="585" height="1266"></div>
+          <div class="copy"><span class="kicker">Custom day</span><h3>Change one day, today or ahead of time</h3><p>Add one-off tasks, skip tasks or rename them for that date only. The next day goes back to the original list, and Back to original clears a date's changes.</p></div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot tall" src="../assets/dtasks/today.webp" alt="Today screen with 3 of 7 tasks done" loading="lazy" width="585" height="1266"></div>
+          <div class="copy"><span class="kicker">Today</span><h3>Double-tap to tick</h3><p>Double-tap anywhere on a task to tick or untick it, so scrolling or holding the phone never checks one by accident. The ring shows done versus planned, and a day counts toward the streak only when every task is done.</p></div>
+        </div>
+        <div class="feature">
+          <div class="media"><img class="shot tall" src="../assets/dtasks/history.webp" alt="History with streaks, per-tag bars and a shaded calendar" loading="lazy" width="585" height="1266"></div>
+          <div class="copy"><span class="kicker">History</span><h3>Consistency per tag</h3><p>A calendar shaded by how much was done, with current and best streak, this month's percentage and a streak for each tag. Past days can be fixed later, and the streak repairs itself.</p></div>
+        </div>
+    </div>
+  </section>
+
+  <section class="section" style="display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span class="kicker">02 · Design decisions</span>
+      <h2 class="h2p">Small rules that shape daily use.</h2>
+    </div>
+    <div class="facts">
+      <div><h3>Two taps within 350 ms</h3><p>The design spec lists an accidental tick as a failure, so a single tap does nothing.</p></div>
+      <div><h3>Custom days store only changes</h3><p>Skipped, renamed and added tasks are saved per date, so a task added to the original later still shows on days planned in advance.</p></div>
+      <div><h3>Frozen day snapshots</h3><p>Once a day starts, its list is saved. Editing the original list later doesn't rewrite history.</p></div>
+      <div><h3>Honest history</h3><p>Days the app wasn't opened are filled in as nothing done, then can be corrected. Streaks are recalculated from stored days every time.</p></div>
+      <div><h3>3 am rollover</h3><p>Ticking at 12:30 am still counts for the evening it belongs to. One function, <code>dayKey</code>, decides the day for the whole app.</p></div>
+      <div><h3>Backup because there's no cloud</h3><p>Deleting the Home Screen icon deletes the data, so the backup card and its reminder are always in view.</p></div>
+    </div>
+    <div class="mcards">
+      <div class="mcard"><div class="media"><img class="shot" src="../assets/dtasks/settings.webp" alt="Settings with appearance, backup and tags" loading="lazy" width="585" height="1266"></div><div class="mtext"><span class="kicker">Settings</span><h3>Backup and restore</h3><p>Back up now exports through the iOS share sheet. Restore checks the app name, version and contents before replacing anything.</p></div></div>
+      <div class="mcard"><div class="media"><img class="shot" src="../assets/dtasks/today-done.webp" alt="Today with every task ticked" loading="lazy" width="585" height="1266"></div><div class="mtext"><span class="kicker">All done</span><h3>The streak goes up</h3><p>When every task is ticked, the ring reads All done and the day counts toward the streak.</p></div></div>
+      <div class="mcard"><div class="media"><img class="shot" src="../assets/dtasks/today-light.webp" alt="Today in light mode" loading="lazy" width="585" height="1266"></div><div class="mtext"><span class="kicker">Appearance</span><h3>Dark, Light or Match iPhone</h3><p>Dark is the default. Light mode follows the same layout.</p></div></div>
+      <div class="mcard"><div class="media"><img class="shot" src="../assets/dtasks/history-light.webp" alt="History in light mode" loading="lazy" width="585" height="1266"></div><div class="mtext"><span class="kicker">Responsive</span><h3>From 320px phones to desktop</h3><p>Sheets become centred dialogs on bigger screens, with a compact landscape layout and safe-area insets.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" style="display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <span class="kicker">03 · Under the hood</span>
+      <h2 class="h2p">Pure rules, tested without a browser.</h2>
+      <p class="lead" style="font-size:16px;max-width:720px">The day-list rules, streak maths, dates and backup format are pure functions, so they run in Node tests. The store takes its storage and a clock as inputs, which makes it testable too.</p>
+    </div>
+    <figure style="margin:0;display:flex;flex-direction:column;gap:10px"><img class="shot" src="../assets/dtasks/architecture.webp" alt="Diagram of the UI, store, IndexedDB, service worker and backup file" loading="lazy" width="1600" height="820" style="width:100%;height:auto;border-radius:14px"><figcaption class="kicker">Diagram, not a screenshot</figcaption></figure>
+    <div class="facts">
+      <div><h3>iOS safe areas</h3><p>Headings sat under the status bar and a gap showed under the tab bar in Home Screen mode. Fixed with safe-area padding and by pinning the body to the screen edges.</p></div>
+      <div><h3>Overlapping writes</h3><p>Review found that overlapping changes could build on stale state. Every store change now runs through a serial queue, and a failed call doesn't block the next.</p></div>
+      <div><h3>Offline updates</h3><p>The service worker precaches a versioned file list and clears old caches. A unit test checks that every file the app loads is in that list.</p></div>
+    </div>
+  </section>
+
+  <a class="next" href="pinacconnect"><span class="t"><span class="kicker">Next project</span><b>PinacConnect</b><small>Barangay management · web + mobile</small></span><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+
+    <footer class="footer">
+      <div class="f-grid">
+        <div class="f-brand">
+          <a class="brand" href="../">Matt Tyrone De Leon<span>.</span></a>
+          <p>Software Developer building web, mobile and desktop software. Based in Bulacan, Philippines.</p>
+          
+        </div>
+        <nav class="f-col" aria-label="Footer">
+          <h4>Navigate</h4>
+          <a href="../#about">About</a>
+          <a href="../#experience">Experience</a>
+          <a href="../#services">Services</a>
+          <a href="../#work">Projects</a>
+          <a href="../#stack">Stack</a>
+          <a href="../#certs">Certs</a>
+          <a href="../#contact">Contact</a>
+          <a href="../assets/Matt-De-Leon-Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+        </nav>
+        <div class="f-col f-social">
+          <h4>Connect</h4>
+          <div class="f-icons">
+            <a href="mailto:matttyronedeleon@gmail.com" aria-label="Email" title="Email"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+            <a href="https://github.com/Matilukto" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+            <a href="https://linkedin.com/in/matttyronedeleon" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2.5 7.5V18h2.6v-7.5zM7.8 6a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm3.4 4.5V18h2.6v-4c0-1.1.4-1.9 1.5-1.9s1.4.8 1.4 1.9v4h2.6v-4.6c0-2.3-1.2-3.1-2.9-3.1-1.3 0-2 .6-2.6 1.3v-1.1z"/></svg></a>
+            <a href="https://www.facebook.com/MattTyroneDL" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="f-bottom"><span>© 2026 Matt Tyrone De Leon</span><a href="#top">Back to top ↑</a></div>
+    </footer>
+</main>
+<script src="../assets/site.js"></script>
+</body>
+</html>
